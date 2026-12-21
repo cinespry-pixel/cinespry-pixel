@@ -126,7 +126,7 @@ It's about creating something that makes a difference.*
 <img src="https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/by_deepak/">
+<a href="https://www.instagram.com/by_deepakkk/">
 <img src="https://img.shields.io/badge/Instagram-F80088?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
